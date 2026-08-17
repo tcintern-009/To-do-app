@@ -3,7 +3,7 @@
 A simple interactive to-do list built with HTML, CSS, and Vanilla JavaScript.
 
 ## Live Link: 
-Here you can access the app: 
+Here you can access the app: https://tcintern-009.github.io/To-do-app/
 
 ## Features
 
